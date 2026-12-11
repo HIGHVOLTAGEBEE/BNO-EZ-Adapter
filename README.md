@@ -47,7 +47,7 @@ Das Testprogramm ermöglicht:
 
 ### Verbindung
 
-1. COM-Port auswählen.
+1. COM-Port auswählen oder Port Suchen Funktion verwenden.
 2. Verbindung herstellen.
 3. Sensorwerte prüfen.
 4. Bei Bedarf den Kompass nullen.
